@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ServidorCafeteria\\ServidorCafeteria.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "ClienteCafeteria\\ClienteCafeteria.csproj",
+        "Action": "Start",
+        "DebugTarget": "ClienteCafeteria"
+      }
+    ]
+  }
+]

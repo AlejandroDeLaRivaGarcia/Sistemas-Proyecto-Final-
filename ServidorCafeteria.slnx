@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClienteCafeteria/ClienteCafeteria.csproj" />
+  <Project Path="ServidorCafeteria/ServidorCafeteria.csproj" />
+</Solution>
